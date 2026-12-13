@@ -1,0 +1,15 @@
+{
+  "issue_id": "FHMM-f2e07ed777ca4d8bb3e588fa31ed5d7f",
+  "created_utc": "2026-12-12T12:10:18.171607+00:00",
+  "affected_component": "Real tick data validation",
+  "severity": "high",
+  "expected_behaviour": "Readable local tick file with a documented schema and time convention",
+  "observed_behaviour": "Only aggregated M5 bars and metadata were found. No tick observations were validated.",
+  "error_message": "FHMM_DATA_PATH is unset and no tick dataset was located.",
+  "tests_attempted": [
+    "Checked configured data variable names",
+    "Inspected workspace and repository data inventory"
+  ],
+  "required_manual_intervention": "Mount the tick file outside Git, set FHMM_DATA_PATH, document its schema and timestamp uniqueness, and rerun validation.",
+  "resolution_status": "BLOCKED"
+}
